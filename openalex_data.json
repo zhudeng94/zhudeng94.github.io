@@ -3,16 +3,16 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-03T09:56:33.144637+00:00",
+  "updated": "2026-12-04T16:42:18.522377+00:00",
   "works_count": 80,
   "retrieved_works_count": 78,
-  "citedby": 8670,
+  "citedby": 8692,
   "hindex": 35,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1914,
+      "num_citations": 1918,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
@@ -30,13 +30,13 @@
     "https://openalex.org/W4220778568": {
       "doi": "10.1038/s43017-022-00285-w",
       "title": "Monitoring global carbon emissions in 2021",
-      "num_citations": 611,
+      "num_citations": 612,
       "year": 2022
     },
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 529,
+      "num_citations": 530,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
@@ -54,7 +54,7 @@
     "https://openalex.org/W4226333000": {
       "doi": "10.5194/essd-14-1639-2022",
       "title": "Comparing national greenhouse gas budgets reported in UNFCCC inventories against atmospheric inversions",
-      "num_citations": 275,
+      "num_citations": 276,
       "year": 2022
     },
     "https://openalex.org/W4387267196": {
@@ -66,7 +66,7 @@
     "https://openalex.org/W3107943296": {
       "doi": "10.1038/s41467-020-20254-5",
       "title": "Author Correction: Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 225,
+      "num_citations": 226,
       "year": 2020
     },
     "https://openalex.org/W3171388596": {
@@ -84,31 +84,31 @@
     "https://openalex.org/W4405740139": {
       "doi": "10.1016/j.jclepro.2024.144572",
       "title": "ESGReveal: An LLM-based approach for extracting structured data from ESG reports",
-      "num_citations": 168,
+      "num_citations": 171,
       "year": 2024
     },
     "https://openalex.org/W4283728299": {
       "doi": "10.1038/s41561-022-00965-8",
       "title": "Global patterns of daily CO2 emissions reductions in the first year of COVID-19",
-      "num_citations": 149,
+      "num_citations": 150,
       "year": 2022
     },
     "https://openalex.org/W4220810246": {
       "doi": "10.1016/j.eng.2021.12.019",
       "title": "Near-Real-Time Carbon Emission Accounting Technology Toward Carbon Neutrality",
-      "num_citations": 147,
+      "num_citations": 148,
       "year": 2022
     },
     "https://openalex.org/W4224902993": {
       "doi": "10.1038/s41597-022-01657-z",
       "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
-      "num_citations": 143,
+      "num_citations": 145,
       "year": 2022
     },
     "https://openalex.org/W3209953998": {
       "doi": "10.1088/1748-9326/ac55b6",
       "title": "Global fossil carbon emissions rebound near pre-COVID-19 levels",
-      "num_citations": 130,
+      "num_citations": 131,
       "year": 2022
     },
     "https://openalex.org/W3209157369": {
@@ -126,7 +126,7 @@
     "https://openalex.org/W3020985045": {
       "doi": "10.48550/arxiv.2004.13614",
       "title": "COVID-19 causes record decline in global CO2 emissions",
-      "num_citations": 107,
+      "num_citations": 108,
       "year": 2020
     },
     "https://openalex.org/W4390733810": {
@@ -150,7 +150,7 @@
     "https://openalex.org/W4319063039": {
       "doi": "10.1038/s41597-023-01963-0",
       "title": "Near-real-time global gridded daily CO2 emissions 2021",
-      "num_citations": 74,
+      "num_citations": 75,
       "year": 2023
     },
     "https://openalex.org/W2949220266": {
@@ -162,7 +162,7 @@
     "https://openalex.org/W3048620929": {
       "doi": "10.1007/s11430-019-9635-x",
       "title": "Embodied carbon emissions in China-US trade",
-      "num_citations": 65,
+      "num_citations": 66,
       "year": 2020
     },
     "https://openalex.org/W4380789872": {
@@ -186,7 +186,7 @@
     "https://openalex.org/W3136139513": {
       "doi": "10.1016/j.adapen.2021.100017",
       "title": "Estimates of daily ground-level NO2 concentrations in China based on Random Forest model integrated K-means",
-      "num_citations": 52,
+      "num_citations": 53,
       "year": 2021
     },
     "https://openalex.org/W4298191149": {
@@ -198,7 +198,7 @@
     "https://openalex.org/W4308886066": {
       "doi": "10.1038/s41597-022-01796-3",
       "title": "Near-real-time daily estimates of fossil fuel CO2 emissions from major high-emission cities in China",
-      "num_citations": 46,
+      "num_citations": 47,
       "year": 2022
     },
     "https://openalex.org/W4220791108": {
@@ -231,17 +231,17 @@
       "num_citations": 27,
       "year": 2022
     },
+    "https://openalex.org/W4391116989": {
+      "doi": "10.1609/aaaiss.v2i1.27656",
+      "title": "AutoPCF: A Novel Automatic Product Carbon Footprint Estimation Framework Based on Large Language Models",
+      "num_citations": 20,
+      "year": 2024
+    },
     "https://openalex.org/W4385714119": {
       "doi": "10.48550/arxiv.2308.04241",
       "title": "AutoPCF: Efficient Product Carbon Footprint Accounting with Large Language Models",
       "num_citations": 20,
       "year": 2023
-    },
-    "https://openalex.org/W4391116989": {
-      "doi": "10.1609/aaaiss.v2i1.27656",
-      "title": "AutoPCF: A Novel Automatic Product Carbon Footprint Estimation Framework Based on Large Language Models",
-      "num_citations": 19,
-      "year": 2024
     },
     "https://openalex.org/W3169989404": {
       "doi": "10.1360/tb-2020-0729",
