@@ -3,10 +3,10 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-06T16:53:01.940655+00:00",
+  "updated": "2026-12-07T21:31:17.430542+00:00",
   "works_count": 80,
   "retrieved_works_count": 78,
-  "citedby": 8706,
+  "citedby": 8713,
   "hindex": 35,
   "works": {
     "https://openalex.org/W4200336467": {
@@ -21,17 +21,17 @@
       "num_citations": 982,
       "year": 2020
     },
+    "https://openalex.org/W4220778568": {
+      "doi": "10.1038/s43017-022-00285-w",
+      "title": "Monitoring global carbon emissions in 2021",
+      "num_citations": 614,
+      "year": 2022
+    },
     "https://openalex.org/W4324026861": {
       "doi": "10.1038/s43017-023-00406-z",
       "title": "Monitoring global carbon emissions in 2022",
       "num_citations": 613,
       "year": 2023
-    },
-    "https://openalex.org/W4220778568": {
-      "doi": "10.1038/s43017-022-00285-w",
-      "title": "Monitoring global carbon emissions in 2021",
-      "num_citations": 613,
-      "year": 2022
     },
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
@@ -42,7 +42,7 @@
     "https://openalex.org/W3035056877": {
       "doi": "10.1038/s41597-020-00708-7",
       "title": "Carbon Monitor, a near-real-time daily dataset of global CO2 emission from fossil fuel and cement production",
-      "num_citations": 376,
+      "num_citations": 377,
       "year": 2020
     },
     "https://openalex.org/W4409363555": {
@@ -90,19 +90,19 @@
     "https://openalex.org/W4283728299": {
       "doi": "10.1038/s41561-022-00965-8",
       "title": "Global patterns of daily CO2 emissions reductions in the first year of COVID-19",
-      "num_citations": 150,
+      "num_citations": 151,
+      "year": 2022
+    },
+    "https://openalex.org/W4224902993": {
+      "doi": "10.1038/s41597-022-01657-z",
+      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
+      "num_citations": 148,
       "year": 2022
     },
     "https://openalex.org/W4220810246": {
       "doi": "10.1016/j.eng.2021.12.019",
       "title": "Near-Real-Time Carbon Emission Accounting Technology Toward Carbon Neutrality",
       "num_citations": 148,
-      "year": 2022
-    },
-    "https://openalex.org/W4224902993": {
-      "doi": "10.1038/s41597-022-01657-z",
-      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
-      "num_citations": 147,
       "year": 2022
     },
     "https://openalex.org/W3209953998": {
@@ -120,7 +120,7 @@
     "https://openalex.org/W4221084249": {
       "doi": "10.1038/s41558-022-01332-6",
       "title": "Emissions rebound from the COVID-19 pandemic",
-      "num_citations": 117,
+      "num_citations": 118,
       "year": 2022
     },
     "https://openalex.org/W3020985045": {
@@ -150,7 +150,7 @@
     "https://openalex.org/W4319063039": {
       "doi": "10.1038/s41597-023-01963-0",
       "title": "Near-real-time global gridded daily CO2 emissions 2021",
-      "num_citations": 75,
+      "num_citations": 76,
       "year": 2023
     },
     "https://openalex.org/W2949220266": {
@@ -198,7 +198,7 @@
     "https://openalex.org/W4308886066": {
       "doi": "10.1038/s41597-022-01796-3",
       "title": "Near-real-time daily estimates of fossil fuel CO2 emissions from major high-emission cities in China",
-      "num_citations": 47,
+      "num_citations": 48,
       "year": 2022
     },
     "https://openalex.org/W4220791108": {
