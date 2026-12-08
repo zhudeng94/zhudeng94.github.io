@@ -3,22 +3,22 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-07T21:31:17.430542+00:00",
+  "updated": "2026-12-08T20:06:10.607269+00:00",
   "works_count": 80,
   "retrieved_works_count": 78,
-  "citedby": 8713,
+  "citedby": 8692,
   "hindex": 35,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1917,
+      "num_citations": 1907,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 982,
+      "num_citations": 976,
       "year": 2020
     },
     "https://openalex.org/W4220778568": {
@@ -36,49 +36,49 @@
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 532,
+      "num_citations": 536,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
       "doi": "10.1038/s41597-020-00708-7",
       "title": "Carbon Monitor, a near-real-time daily dataset of global CO2 emission from fossil fuel and cement production",
-      "num_citations": 377,
+      "num_citations": 376,
       "year": 2020
     },
     "https://openalex.org/W4409363555": {
       "doi": "10.1038/s43017-025-00658-x",
       "title": "Global carbon emissions and decarbonization in 2024",
-      "num_citations": 302,
+      "num_citations": 304,
       "year": 2025
     },
     "https://openalex.org/W4226333000": {
       "doi": "10.5194/essd-14-1639-2022",
       "title": "Comparing national greenhouse gas budgets reported in UNFCCC inventories against atmospheric inversions",
-      "num_citations": 276,
+      "num_citations": 274,
       "year": 2022
     },
     "https://openalex.org/W4387267196": {
       "doi": "10.1038/s41561-023-01274-4",
       "title": "Global increase in biomass carbon stock dominated by growth of northern young forests over past decade",
-      "num_citations": 231,
+      "num_citations": 230,
       "year": 2023
     },
     "https://openalex.org/W3107943296": {
       "doi": "10.1038/s41467-020-20254-5",
       "title": "Author Correction: Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 227,
+      "num_citations": 226,
       "year": 2020
     },
     "https://openalex.org/W3171388596": {
       "doi": "10.1016/s2542-5196(21)00131-5",
       "title": "Population ageing and deaths attributable to ambient PM2·5 pollution: a global analysis of economic cost",
-      "num_citations": 199,
+      "num_citations": 196,
       "year": 2021
     },
     "https://openalex.org/W4323362488": {
       "doi": "10.5194/essd-15-963-2023",
       "title": "National CO 2 budgets (2015–2020) inferred from atmospheric CO 2 observations in support of the global stocktake",
-      "num_citations": 193,
+      "num_citations": 194,
       "year": 2023
     },
     "https://openalex.org/W4405740139": {
@@ -93,15 +93,15 @@
       "num_citations": 151,
       "year": 2022
     },
-    "https://openalex.org/W4224902993": {
-      "doi": "10.1038/s41597-022-01657-z",
-      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
-      "num_citations": 148,
-      "year": 2022
-    },
     "https://openalex.org/W4220810246": {
       "doi": "10.1016/j.eng.2021.12.019",
       "title": "Near-Real-Time Carbon Emission Accounting Technology Toward Carbon Neutrality",
+      "num_citations": 149,
+      "year": 2022
+    },
+    "https://openalex.org/W4224902993": {
+      "doi": "10.1038/s41597-022-01657-z",
+      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
       "num_citations": 148,
       "year": 2022
     },
@@ -114,7 +114,7 @@
     "https://openalex.org/W3209157369": {
       "doi": "10.1016/j.xinn.2021.100182",
       "title": "Near-real-time global gridded daily CO2 emissions",
-      "num_citations": 123,
+      "num_citations": 122,
       "year": 2021
     },
     "https://openalex.org/W4221084249": {
@@ -126,7 +126,7 @@
     "https://openalex.org/W3020985045": {
       "doi": "10.48550/arxiv.2004.13614",
       "title": "COVID-19 causes record decline in global CO2 emissions",
-      "num_citations": 108,
+      "num_citations": 107,
       "year": 2020
     },
     "https://openalex.org/W4390733810": {
@@ -144,7 +144,7 @@
     "https://openalex.org/W3096254201": {
       "doi": "10.1029/2020gl090244",
       "title": "Local Anomalies in the Column‐Averaged Dry Air Mole Fractions of Carbon Dioxide Across the Globe During the First Months of the Coronavirus Recession",
-      "num_citations": 82,
+      "num_citations": 81,
       "year": 2020
     },
     "https://openalex.org/W4319063039": {
@@ -180,7 +180,7 @@
     "https://openalex.org/W2961693356": {
       "doi": "10.1016/j.apenergy.2019.113498",
       "title": "Incorporating health co-benefits into regional carbon emission reduction policy making: A case study of China’s power sector",
-      "num_citations": 56,
+      "num_citations": 55,
       "year": 2019
     },
     "https://openalex.org/W3136139513": {
@@ -246,7 +246,7 @@
     "https://openalex.org/W3169989404": {
       "doi": "10.1360/tb-2020-0729",
       "title": "Impact on China’s CO2 emissions from COVID-19 pandemic",
-      "num_citations": 19,
+      "num_citations": 18,
       "year": 2020
     },
     "https://openalex.org/W4400849677": {
