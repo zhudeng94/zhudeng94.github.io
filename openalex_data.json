@@ -3,16 +3,16 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-08T20:06:10.607269+00:00",
+  "updated": "2026-12-09T23:11:16.294138+00:00",
   "works_count": 80,
   "retrieved_works_count": 78,
-  "citedby": 8692,
+  "citedby": 8699,
   "hindex": 35,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1907,
+      "num_citations": 1908,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
@@ -30,25 +30,25 @@
     "https://openalex.org/W4324026861": {
       "doi": "10.1038/s43017-023-00406-z",
       "title": "Monitoring global carbon emissions in 2022",
-      "num_citations": 613,
+      "num_citations": 612,
       "year": 2023
     },
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 536,
+      "num_citations": 537,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
       "doi": "10.1038/s41597-020-00708-7",
       "title": "Carbon Monitor, a near-real-time daily dataset of global CO2 emission from fossil fuel and cement production",
-      "num_citations": 376,
+      "num_citations": 377,
       "year": 2020
     },
     "https://openalex.org/W4409363555": {
       "doi": "10.1038/s43017-025-00658-x",
       "title": "Global carbon emissions and decarbonization in 2024",
-      "num_citations": 304,
+      "num_citations": 306,
       "year": 2025
     },
     "https://openalex.org/W4226333000": {
@@ -96,7 +96,7 @@
     "https://openalex.org/W4220810246": {
       "doi": "10.1016/j.eng.2021.12.019",
       "title": "Near-Real-Time Carbon Emission Accounting Technology Toward Carbon Neutrality",
-      "num_citations": 149,
+      "num_citations": 150,
       "year": 2022
     },
     "https://openalex.org/W4224902993": {
@@ -120,7 +120,7 @@
     "https://openalex.org/W4221084249": {
       "doi": "10.1038/s41558-022-01332-6",
       "title": "Emissions rebound from the COVID-19 pandemic",
-      "num_citations": 118,
+      "num_citations": 117,
       "year": 2022
     },
     "https://openalex.org/W3020985045": {
@@ -150,7 +150,7 @@
     "https://openalex.org/W4319063039": {
       "doi": "10.1038/s41597-023-01963-0",
       "title": "Near-real-time global gridded daily CO2 emissions 2021",
-      "num_citations": 76,
+      "num_citations": 77,
       "year": 2023
     },
     "https://openalex.org/W2949220266": {
@@ -168,7 +168,7 @@
     "https://openalex.org/W4380789872": {
       "doi": "10.5194/acp-23-6599-2023",
       "title": "Monitoring and quantifying CO 2 emissions of isolated power plants from space",
-      "num_citations": 61,
+      "num_citations": 63,
       "year": 2023
     },
     "https://openalex.org/W4379875502": {
