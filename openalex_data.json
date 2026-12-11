@@ -3,64 +3,64 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-09T23:11:16.294138+00:00",
+  "updated": "2026-12-11T01:15:07.450205+00:00",
   "works_count": 80,
   "retrieved_works_count": 78,
-  "citedby": 8699,
+  "citedby": 8728,
   "hindex": 35,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1908,
+      "num_citations": 1909,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 976,
+      "num_citations": 979,
       "year": 2020
     },
     "https://openalex.org/W4220778568": {
       "doi": "10.1038/s43017-022-00285-w",
       "title": "Monitoring global carbon emissions in 2021",
-      "num_citations": 614,
+      "num_citations": 615,
       "year": 2022
     },
     "https://openalex.org/W4324026861": {
       "doi": "10.1038/s43017-023-00406-z",
       "title": "Monitoring global carbon emissions in 2022",
-      "num_citations": 612,
+      "num_citations": 613,
       "year": 2023
     },
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 537,
+      "num_citations": 540,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
       "doi": "10.1038/s41597-020-00708-7",
       "title": "Carbon Monitor, a near-real-time daily dataset of global CO2 emission from fossil fuel and cement production",
-      "num_citations": 377,
+      "num_citations": 378,
       "year": 2020
     },
     "https://openalex.org/W4409363555": {
       "doi": "10.1038/s43017-025-00658-x",
       "title": "Global carbon emissions and decarbonization in 2024",
-      "num_citations": 306,
+      "num_citations": 307,
       "year": 2025
     },
     "https://openalex.org/W4226333000": {
       "doi": "10.5194/essd-14-1639-2022",
       "title": "Comparing national greenhouse gas budgets reported in UNFCCC inventories against atmospheric inversions",
-      "num_citations": 274,
+      "num_citations": 277,
       "year": 2022
     },
     "https://openalex.org/W4387267196": {
       "doi": "10.1038/s41561-023-01274-4",
       "title": "Global increase in biomass carbon stock dominated by growth of northern young forests over past decade",
-      "num_citations": 230,
+      "num_citations": 234,
       "year": 2023
     },
     "https://openalex.org/W3107943296": {
@@ -72,7 +72,7 @@
     "https://openalex.org/W3171388596": {
       "doi": "10.1016/s2542-5196(21)00131-5",
       "title": "Population ageing and deaths attributable to ambient PM2·5 pollution: a global analysis of economic cost",
-      "num_citations": 196,
+      "num_citations": 197,
       "year": 2021
     },
     "https://openalex.org/W4323362488": {
@@ -84,25 +84,25 @@
     "https://openalex.org/W4405740139": {
       "doi": "10.1016/j.jclepro.2024.144572",
       "title": "ESGReveal: An LLM-based approach for extracting structured data from ESG reports",
-      "num_citations": 172,
+      "num_citations": 176,
       "year": 2024
     },
     "https://openalex.org/W4283728299": {
       "doi": "10.1038/s41561-022-00965-8",
       "title": "Global patterns of daily CO2 emissions reductions in the first year of COVID-19",
-      "num_citations": 151,
+      "num_citations": 152,
+      "year": 2022
+    },
+    "https://openalex.org/W4224902993": {
+      "doi": "10.1038/s41597-022-01657-z",
+      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
+      "num_citations": 150,
       "year": 2022
     },
     "https://openalex.org/W4220810246": {
       "doi": "10.1016/j.eng.2021.12.019",
       "title": "Near-Real-Time Carbon Emission Accounting Technology Toward Carbon Neutrality",
       "num_citations": 150,
-      "year": 2022
-    },
-    "https://openalex.org/W4224902993": {
-      "doi": "10.1038/s41597-022-01657-z",
-      "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
-      "num_citations": 148,
       "year": 2022
     },
     "https://openalex.org/W3209953998": {
@@ -132,7 +132,7 @@
     "https://openalex.org/W4390733810": {
       "doi": "10.1038/s43247-023-01190-w",
       "title": "Assessment of methane emissions from oil, gas and coal sectors across inventories and atmospheric inversions",
-      "num_citations": 96,
+      "num_citations": 98,
       "year": 2024
     },
     "https://openalex.org/W2967171552": {
@@ -174,7 +174,7 @@
     "https://openalex.org/W4379875502": {
       "doi": "10.1038/s41597-023-02284-y",
       "title": "Carbon Monitor Europe near-real-time daily CO2 emissions for 27 EU countries and the United Kingdom",
-      "num_citations": 56,
+      "num_citations": 57,
       "year": 2023
     },
     "https://openalex.org/W2961693356": {
