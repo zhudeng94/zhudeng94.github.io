@@ -3,10 +3,10 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-12T23:48:51.275753+00:00",
+  "updated": "2026-12-13T23:34:35.143868+00:00",
   "works_count": 79,
   "retrieved_works_count": 77,
-  "citedby": 8656,
+  "citedby": 8662,
   "hindex": 33,
   "works": {
     "https://openalex.org/W4200336467": {
@@ -18,7 +18,7 @@
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 1064,
+      "num_citations": 1065,
       "year": 2020
     },
     "https://openalex.org/W4324026861": {
@@ -36,7 +36,7 @@
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 536,
+      "num_citations": 537,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
@@ -48,7 +48,7 @@
     "https://openalex.org/W4409363555": {
       "doi": "10.1038/s43017-025-00658-x",
       "title": "Global carbon emissions and decarbonization in 2024",
-      "num_citations": 303,
+      "num_citations": 304,
       "year": 2025
     },
     "https://openalex.org/W4226333000": {
@@ -60,7 +60,7 @@
     "https://openalex.org/W4387267196": {
       "doi": "10.1038/s41561-023-01274-4",
       "title": "Global increase in biomass carbon stock dominated by growth of northern young forests over past decade",
-      "num_citations": 231,
+      "num_citations": 232,
       "year": 2023
     },
     "https://openalex.org/W3107943296": {
@@ -84,7 +84,7 @@
     "https://openalex.org/W4405740139": {
       "doi": "10.1016/j.jclepro.2024.144572",
       "title": "ESGReveal: An LLM-based approach for extracting structured data from ESG reports",
-      "num_citations": 174,
+      "num_citations": 175,
       "year": 2024
     },
     "https://openalex.org/W4283728299": {
@@ -114,7 +114,7 @@
     "https://openalex.org/W3209157369": {
       "doi": "10.1016/j.xinn.2021.100182",
       "title": "Near-real-time global gridded daily CO2 emissions",
-      "num_citations": 122,
+      "num_citations": 123,
       "year": 2021
     },
     "https://openalex.org/W4221084249": {
