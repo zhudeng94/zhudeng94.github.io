@@ -3,22 +3,22 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-16T18:43:40.490386+00:00",
+  "updated": "2026-12-17T14:56:21.035239+00:00",
   "works_count": 79,
   "retrieved_works_count": 77,
-  "citedby": 8678,
+  "citedby": 8682,
   "hindex": 33,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1908,
+      "num_citations": 1909,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 1067,
+      "num_citations": 1066,
       "year": 2020
     },
     "https://openalex.org/W4324026861": {
@@ -36,7 +36,7 @@
     "https://openalex.org/W4393938405": {
       "doi": "10.1038/s43017-024-00532-2",
       "title": "Global carbon emissions in 2023",
-      "num_citations": 539,
+      "num_citations": 540,
       "year": 2024
     },
     "https://openalex.org/W3035056877": {
@@ -66,7 +66,7 @@
     "https://openalex.org/W3107943296": {
       "doi": "10.1038/s41467-020-20254-5",
       "title": "Author Correction: Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 227,
+      "num_citations": 228,
       "year": 2020
     },
     "https://openalex.org/W3171388596": {
@@ -84,7 +84,7 @@
     "https://openalex.org/W4405740139": {
       "doi": "10.1016/j.jclepro.2024.144572",
       "title": "ESGReveal: An LLM-based approach for extracting structured data from ESG reports",
-      "num_citations": 179,
+      "num_citations": 180,
       "year": 2024
     },
     "https://openalex.org/W4283728299": {
@@ -144,7 +144,7 @@
     "https://openalex.org/W4319063039": {
       "doi": "10.1038/s41597-023-01963-0",
       "title": "Near-real-time global gridded daily CO2 emissions 2021",
-      "num_citations": 77,
+      "num_citations": 78,
       "year": 2023
     },
     "https://openalex.org/W2949220266": {
