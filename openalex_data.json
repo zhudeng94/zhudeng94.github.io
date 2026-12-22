@@ -3,10 +3,10 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-21T17:41:05.542869+00:00",
-  "works_count": 79,
-  "retrieved_works_count": 77,
-  "citedby": 8746,
+  "updated": "2026-12-22T15:38:38.680796+00:00",
+  "works_count": 82,
+  "retrieved_works_count": 80,
+  "citedby": 8765,
   "hindex": 34,
   "works": {
     "https://openalex.org/W4200336467": {
@@ -18,7 +18,7 @@
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 1073,
+      "num_citations": 1074,
       "year": 2020
     },
     "https://openalex.org/W4220778568": {
@@ -30,7 +30,7 @@
     "https://openalex.org/W4324026861": {
       "doi": "10.1038/s43017-023-00406-z",
       "title": "Monitoring global carbon emissions in 2022",
-      "num_citations": 619,
+      "num_citations": 620,
       "year": 2023
     },
     "https://openalex.org/W4393938405": {
@@ -60,7 +60,7 @@
     "https://openalex.org/W4387267196": {
       "doi": "10.1038/s41561-023-01274-4",
       "title": "Global increase in biomass carbon stock dominated by growth of northern young forests over past decade",
-      "num_citations": 235,
+      "num_citations": 236,
       "year": 2023
     },
     "https://openalex.org/W3107943296": {
@@ -90,7 +90,7 @@
     "https://openalex.org/W4224902993": {
       "doi": "10.1038/s41597-022-01657-z",
       "title": "Carbon Monitor Cities near-real-time daily estimates of CO2 emissions from 1500 cities worldwide",
-      "num_citations": 154,
+      "num_citations": 156,
       "year": 2022
     },
     "https://openalex.org/W4283728299": {
@@ -120,7 +120,7 @@
     "https://openalex.org/W4221084249": {
       "doi": "10.1038/s41558-022-01332-6",
       "title": "Emissions rebound from the COVID-19 pandemic",
-      "num_citations": 119,
+      "num_citations": 120,
       "year": 2022
     },
     "https://openalex.org/W4390733810": {
@@ -180,7 +180,7 @@
     "https://openalex.org/W3136139513": {
       "doi": "10.1016/j.adapen.2021.100017",
       "title": "Estimates of daily ground-level NO2 concentrations in China based on Random Forest model integrated K-means",
-      "num_citations": 53,
+      "num_citations": 54,
       "year": 2021
     },
     "https://openalex.org/W4298191149": {
@@ -260,6 +260,12 @@
       "title": "Monthly methane emissions in Chinese mainland provinces from 2013–2022",
       "num_citations": 15,
       "year": 2025
+    },
+    "https://openalex.org/W7131312651": {
+      "doi": "10.1038/s41597-026-06621-9",
+      "title": "Global daily CO2 emissions from 1970 to 2024",
+      "num_citations": 11,
+      "year": 2026
     },
     "https://openalex.org/W4401958719": {
       "doi": "10.1038/s44284-024-00115-8",
@@ -351,6 +357,12 @@
       "num_citations": 2,
       "year": 2020
     },
+    "https://openalex.org/W7161817990": {
+      "doi": "10.1038/s43017-026-00791-1",
+      "title": "China’s net-zero budget",
+      "num_citations": 1,
+      "year": 2026
+    },
     "https://openalex.org/W7155363179": {
       "doi": "10.1016/j.resconrec.2026.108965",
       "title": "East Asia’s terrestrial carbon sink revisited: How fossil fuel emission uncertainties reshape regional carbon sink and implications for global carbon budgets",
@@ -390,6 +402,12 @@
     "https://openalex.org/W7202121031": {
       "doi": "10.5281/zenodo.21874125",
       "title": "Global Greenhous Gas Reconciliation 2025",
+      "num_citations": 0,
+      "year": 2026
+    },
+    "https://openalex.org/W7135184322": {
+      "doi": "10.5194/egusphere-egu26-17182",
+      "title": "National greenhouse gas budgets reconciliation 2025",
       "num_citations": 0,
       "year": 2026
     },
