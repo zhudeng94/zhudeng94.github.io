@@ -3,10 +3,10 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-22T15:38:38.680796+00:00",
+  "updated": "2026-12-23T15:36:32.318006+00:00",
   "works_count": 82,
   "retrieved_works_count": 80,
-  "citedby": 8765,
+  "citedby": 8766,
   "hindex": 34,
   "works": {
     "https://openalex.org/W4200336467": {
@@ -18,7 +18,7 @@
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 1074,
+      "num_citations": 1075,
       "year": 2020
     },
     "https://openalex.org/W4220778568": {
