@@ -3,22 +3,22 @@
   "source": "OpenAlex",
   "author_id": "https://openalex.org/A5088725316",
   "orcid": "https://orcid.org/0000-0002-6409-9578",
-  "updated": "2026-12-25T15:32:01.030193+00:00",
+  "updated": "2026-12-26T14:45:20.934889+00:00",
   "works_count": 82,
   "retrieved_works_count": 80,
-  "citedby": 8782,
+  "citedby": 8787,
   "hindex": 34,
   "works": {
     "https://openalex.org/W4200336467": {
       "doi": "10.1038/s43017-021-00244-x",
       "title": "Challenges and opportunities for carbon neutrality in China",
-      "num_citations": 1919,
+      "num_citations": 1920,
       "year": 2021
     },
     "https://openalex.org/W3093475346": {
       "doi": "10.1038/s41467-020-18922-7",
       "title": "Near-real-time monitoring of global CO2 emissions reveals the effects of the COVID-19 pandemic",
-      "num_citations": 1075,
+      "num_citations": 1076,
       "year": 2020
     },
     "https://openalex.org/W4324026861": {
@@ -48,7 +48,7 @@
     "https://openalex.org/W4409363555": {
       "doi": "10.1038/s43017-025-00658-x",
       "title": "Global carbon emissions and decarbonization in 2024",
-      "num_citations": 306,
+      "num_citations": 308,
       "year": 2025
     },
     "https://openalex.org/W4226333000": {
@@ -126,7 +126,7 @@
     "https://openalex.org/W4390733810": {
       "doi": "10.1038/s43247-023-01190-w",
       "title": "Assessment of methane emissions from oil, gas and coal sectors across inventories and atmospheric inversions",
-      "num_citations": 96,
+      "num_citations": 97,
       "year": 2024
     },
     "https://openalex.org/W2967171552": {
